@@ -12,7 +12,7 @@
 Software engineer, security researcher, and reverse engineer. I analyze how systems behave, audit weak points, and engineer resilient solutions.
 
 - **Website:** [agsx-bit.github.io](https://agsx-bit.github.io/)
-- **DEV Community:** [dev.to/agsx](https://dev.to/agsx)
+- **DEV Community:** [dev.to/agsx](https://dev.to/agsx) · [dev.to/hk1](https://dev.to/hk1)
 - **ORCID:** [0000-0002-4245-9296](https://orcid.org/0000-0002-4245-9296)
 - **Languages:** Java, PHP, Node.js, Python
 - **Security & Reversing:** Reverse engineering, network safety, vulnerability assessment, OSINT
