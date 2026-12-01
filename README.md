@@ -21,6 +21,7 @@ Software engineer, security researcher, and reverse engineer. I analyze how syst
 ### Public Repositories
 
 - **[aGsx-sentinel](https://github.com/aGsx-bit/aGsx-sentinel)** — Autonomous LLM-powered penetration testing, vulnerability assessment, and security audit platform
+- **[Ahswar](https://github.com/aGsx-bit/Ahswar)** — Fast local file search for Windows with PyQt6, Win32 Fast Scan, optional NTFS MFT + USN Journal indexing, and native C acceleration
 - **[TelegramHunter](https://github.com/aGsx-bit/TelegramHunter)** — Multi-account Telegram OSINT system for message search, entity enumeration, link discovery, and JSON export
 - **[blackhole-ascii](https://github.com/aGsx-bit/blackhole-ascii)** — Pure-code 32,768-particle 3D gravitational lensing ASCII black hole simulation in Python (NumPy + Tkinter)
 - **[snow-couple-ascii](https://github.com/aGsx-bit/snow-couple-ascii)** — 30 FPS pure-code procedural ASCII snowman & snowgirl animation in Python
